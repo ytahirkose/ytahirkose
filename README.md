@@ -4,7 +4,7 @@ Welcome to my GitHub profile! I'm a senior software developer, Ant Design contri
 
 ## 🛠️ Skills
 
-Backend: Java 21/17, Spring Boot 4/3, Microservices, Modular Monolith, Apache Kafka, Spring Security, Spring WebFlux, Ehcache, Redis,
+Backend: Java, Spring Boot, Microservices, Modular Monolith, Apache Kafka, Spring Security, Spring WebFlux, Ehcache, Redis,
 Structured Logging (SLF4J / Logback), REST APIs, PostgreSQL, MongoDB, Maven, Gradle
 Security, DevOps & AI Tooling: CyberArk, Fortify, JFrog Xray, Docker, Jenkins, OpenShift/Kubernetes, Git, GitHub Copilot, Cursor, MCP
 Frontend & Performance: React, TypeScript, JavaScript, Angular, Vue.js, Next.js, Redux Toolkit, RTK Query, NgRx, Pinia, RxJS, React
