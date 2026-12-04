@@ -1,21 +1,41 @@
-## Hi there 👋
+# Hi, I'm Yaşar Tahir Köse
 
-Welcome to my GitHub profile! I'm a senior software developer, Ant Design contributor.
+**Senior Software Developer** · **Open-Source Maintainer** · **[Ant Design](https://github.com/ant-design/ant-design) Contributor**
 
-## 🛠️ Skills
+I build scalable frontend architectures, high-performance React/TypeScript libraries, and distributed backend systems with Java & Spring Boot.
 
-Backend: Java, Spring Boot, Microservices, Modular Monolith, Apache Kafka, Spring Security, Spring WebFlux, Ehcache, Redis,
-Structured Logging (SLF4J / Logback), REST APIs, PostgreSQL, MongoDB, Maven, Gradle
-Security, DevOps & AI Tooling: CyberArk, Fortify, JFrog Xray, Docker, Jenkins, OpenShift/Kubernetes, Git, GitHub Copilot, Cursor, MCP
-Frontend & Performance: React, TypeScript, JavaScript, Angular, Vue.js, Next.js, Redux Toolkit, RTK Query, NgRx, Pinia, RxJS, React
-Router, Lit Web Components, Shadow DOM, Vite, Tailwind CSS, Sass, GraphQL, Ant Design, Core Web Vitals, Code Splitting
-Testing & Quality: Vitest, React Testing Library, Jest, ESLint, Prettier, Husky, SonarQube
-Mobile & Integrations: iOS/Android WebView (Native Bridge), PDF Streaming, Payments (Masterpass, Carrier Billing, PCI-DSS), Google
-OAuth, Magnolia CMS, Google Analytics, Insider
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ytahirkose-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ytahirkose)
+[![npm](https://img.shields.io/badge/npm-~ytahirkose-CB3837?style=flat&logo=npm&logoColor=white)](https://www.npmjs.com/~ytahirkose)
+[![Email](https://img.shields.io/badge/Email-ytahirkose%40gmail.com-1F2937?style=flat&logo=gmail&logoColor=white)](mailto:ytahirkose@gmail.com)
 
-## 📫 Contact Me
+---
 
-- [LinkedIn](https://www.linkedin.com/in/ytahirkose)
-- [Email](mailto:ytahirkose@gmail.com)
+### Open-Source Packages
 
-Thanks for stopping by! 😊
+| Package | Version | Description |
+| :--- | :---: | :--- |
+| [**advanced-client-fetch**](https://github.com/ytahirkose/advanced-client-fetch) | [![npm](https://img.shields.io/npm/v/advanced-client-fetch?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/advanced-client-fetch) | Fetch-first HTTP client with middleware plugins (retry, cache, dedupe, rate-limit, circuit-breaker), SSRF protection, and [Axios adapter](https://www.npmjs.com/package/advanced-client-fetch-axios-adapter). |
+| [**draggable-react-drawer**](https://github.com/ytahirkose/draggable-react-drawer) | [![npm](https://img.shields.io/npm/v/draggable-react-drawer?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/draggable-react-drawer) | Zero-dependency draggable React drawer & bottom sheet with velocity-aware snap points, multi-position support, SSR safety, and accessibility. |
+| [**react-lens-cache**](https://github.com/ytahirkose/redux-lens-cache) | [![npm](https://img.shields.io/npm/v/react-lens-cache?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/react-lens-cache) | Automatic slice-versioned memoization and smart selectors for Redux & React-Redux to eliminate unnecessary re-renders. |
+| [**react-text-ellipsis-clamp**](https://github.com/ytahirkose/react-text-ellipsis-clamp) | [![npm](https://img.shields.io/npm/v/react-text-ellipsis-clamp?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/react-text-ellipsis-clamp) | Tiny (~1KB gzip) React multi-line text truncation component with `ResizeObserver` overflow detection and customizable expand/collapse toggle. |
+| [**react-touch-outside**](https://github.com/ytahirkose/react-touch-outside) | [![npm](https://img.shields.io/npm/v/react-touch-outside?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/react-touch-outside) | Lightweight React hook & component for outside clicks, touches, and Escape key with Shadow DOM support and mobile deduplication. |
+| [**debounce-throttle-lite**](https://github.com/ytahirkose/debounce-throttle-lite) | [![npm](https://img.shields.io/npm/v/debounce-throttle-lite?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/debounce-throttle-lite) | Zero-dependency TypeScript debounce & throttle utility with `AbortSignal`, `maxWait`, leading/trailing control, and dual ESM/CJS builds. |
+
+---
+
+### Tech Stack & Expertise
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend & Performance** | React, TypeScript, JavaScript, Next.js, Angular, Vue.js, Redux Toolkit, RTK Query, NgRx, Pinia, RxJS, React Router, Lit Web Components, Shadow DOM, Vite, Tailwind CSS, Sass, GraphQL, Ant Design, Core Web Vitals, Code Splitting |
+| **Backend & Architecture** | Java, Spring Boot, Microservices, Modular Monolith, Apache Kafka, Spring Security, Spring WebFlux, Ehcache, Redis, SLF4J / Logback, REST APIs, PostgreSQL, MongoDB, Maven, Gradle |
+| **Testing & Quality** | Vitest, Jest, React Testing Library, ESLint, Prettier, Husky, SonarQube |
+| **Security, DevOps & AI** | Docker, OpenShift / Kubernetes, Jenkins, Git, CyberArk, Fortify, JFrog Xray, GitHub Copilot, Cursor, MCP |
+| **Mobile & Integrations** | iOS / Android WebView (Native Bridge), PDF Streaming, Payments (Masterpass, Carrier Billing, PCI-DSS), Google OAuth, Magnolia CMS, Google Analytics, Insider |
+
+---
+
+### Open Source Contributions
+
+- **[ant-design/ant-design](https://github.com/ant-design/ant-design)** — Contributor to the enterprise React UI library.
+- **[npm/~ytahirkose](https://www.npmjs.com/~ytahirkose)** — Author & maintainer of 7 published TypeScript & React packages.
