@@ -14,6 +14,9 @@ I build scalable frontend architectures, high-performance React/TypeScript libra
 
 | Package | Version | Description |
 | :--- | :---: | :--- |
+| [**promptbox**](https://github.com/ytahirkose/promptbox) | [![npm](https://img.shields.io/npm/v/promptbox?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/promptbox) | Zero-dependency headless AI prompt composer (~6KB) with inline `@mentions`, `/commands`, Smart Paste-Collapse, IME safety, and undo/redo. |
+| [**layout-scan**](https://github.com/ytahirkose/layout-scan) | [![npm](https://img.shields.io/npm/v/layout-scan?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/layout-scan) | Visual CSS geometry X-ray for CLS layout shifts, mobile overflow, trapped `z-index`, and broken `position: sticky` — with Agent export & Playwright CI assertions. |
+| [**dom2mcp**](https://github.com/ytahirkose/dom2mcp) | [![npm](https://img.shields.io/npm/v/dom2mcp?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/dom2mcp) | Make any React or web app controllable by Chrome WebMCP (`navigator.modelContext`) & browser AI agents in 1 line with HITL approval guards. |
 | [**advanced-client-fetch**](https://github.com/ytahirkose/advanced-client-fetch) | [![npm](https://img.shields.io/npm/v/advanced-client-fetch?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/advanced-client-fetch) | Fetch-first HTTP client with middleware plugins (retry, cache, dedupe, rate-limit, circuit-breaker), SSRF protection, and [Axios adapter](https://www.npmjs.com/package/advanced-client-fetch-axios-adapter). |
 | [**draggable-react-drawer**](https://github.com/ytahirkose/draggable-react-drawer) | [![npm](https://img.shields.io/npm/v/draggable-react-drawer?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/draggable-react-drawer) | Zero-dependency draggable React drawer & bottom sheet with velocity-aware snap points, multi-position support, SSR safety, and accessibility. |
 | [**react-lens-cache**](https://github.com/ytahirkose/redux-lens-cache) | [![npm](https://img.shields.io/npm/v/react-lens-cache?style=flat&color=2563EB&label=)](https://www.npmjs.com/package/react-lens-cache) | Automatic slice-versioned memoization and smart selectors for Redux & React-Redux to eliminate unnecessary re-renders. |
@@ -38,4 +41,4 @@ I build scalable frontend architectures, high-performance React/TypeScript libra
 ### Open Source Contributions
 
 - **[ant-design/ant-design](https://github.com/ant-design/ant-design)** — Contributor to the enterprise React UI library.
-- **[npm/~ytahirkose](https://www.npmjs.com/~ytahirkose)** — Author & maintainer of 7 published TypeScript & React packages.
+- **[npm/~ytahirkose](https://www.npmjs.com/~ytahirkose)** — Author & maintainer of 10 published TypeScript & React packages.
