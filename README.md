@@ -1,6 +1,6 @@
 # Hi, I'm Yaşar Tahir Köse
 
-**Senior Software Developer** · **Open-Source Author (10 npm packages)** · **[Ant Design](https://github.com/ant-design/ant-design) Contributor**
+**Senior Software Developer** · **Open-Source Author (10 npm packages)**
 
 I architect high-performance React/TypeScript libraries, AI-native frontend tooling, and scalable distributed systems with Java & Spring Boot.
 
