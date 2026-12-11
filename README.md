@@ -2,7 +2,7 @@
 
 **Senior Software Developer** · **Open-Source Author (10 npm packages)**
 
-I architect high-performance React/TypeScript libraries, AI-native frontend tooling, and scalable distributed systems with Java & Spring Boot.
+I architect high-performance React/TypeScript libraries and scalable distributed systems with Java & Spring Boot.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ytahirkose-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ytahirkose)
 [![npm](https://img.shields.io/badge/npm-~ytahirkose-CB3837?style=flat&logo=npm&logoColor=white)](https://www.npmjs.com/~ytahirkose)
